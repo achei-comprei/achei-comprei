@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Achei Comprei – GAMES XXX</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+    header {
+      background-color: #ffcc00;
+      padding: 30px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+    section {
+      padding: 20px;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .produto {
+      background-color: #fff;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+      padding: 20px;
+    }
+    .produto img {
+      max-width: 100%;
+      border-radius: 5px;
+    }
+    .produto h3 {
+      margin-top: 15px;
+      font-size: 1.5em;
+    }
+    .produto p {
+      margin: 10px 0;
+    }
+    .produto a {
+      display: inline-block;
+      background-color: #3483fa;
+      color: #fff;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+    }
+    .categorias ul {
+      list-style: none;
+      padding: 0;
+    }
+    .categorias li {
+      margin: 10px 0;
+    }
+    .categorias a {
+      color: #3483fa;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      background-color: #333;
+      color: #fff;
+      text-align: center;
+      padding: 30px;
+      margin-top: 40px;
+    }
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Achei Comprei</h1>
+    <p>Achou? Então corre e compra!</p>
+  </header>
+
+  <section>
+    <h2>🎮 Produtos em Destaque</h2>
+
+    <div class="produto">
+      <img src="https://http2.mlstatic.com/D_NQ_NP_2X_951578-MLU72879829474_112023-F.webp" alt="Fone Gamer QKZ AK6">
+      <h3>Fone Gamer QKZ AK6</h3>
+      <p>De R$35,61 por <strong>R$31,69</strong> (11% OFF) – Frete grátis</p>
+      <a href="https://mercadolivre.com/sec/2hN24pe" target="_blank">Comprar agora</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://http2.mlstatic.com/D_NQ_NP_2X_837226-MLU72879829474_112023-F.webp" alt="Headset JBL Quantum 100m2">
+      <h3>Headset JBL Quantum 100m2</h3>
+      <p>De R$229 por <strong>R$171</strong> (25% OFF) – Frete grátis</p>
+      <a href="https://mercadolivre.com/sec/2hN24pe" target="_blank">Comprar agora</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://http2.mlstatic.com/D_NQ_NP_2X_951578-MLU72879829474_112023-F.webp" alt="Controle Xbox Shock Blue">
+      <h3>Controle Xbox Shock Blue</h3>
+      <p>De R$469 por <strong>R$426,79</strong> (9% OFF) – Frete grátis</p>
+      <a href="https://mercadolivre.com/sec/2hN24pe" target="_blank">Comprar agora</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://http2.mlstatic.com/D_NQ_NP_2X_837226-MLU72879829474_112023-F.webp" alt="Playstation 5 Slim">
+      <h3>Playstation 5 Slim – Mídia Física</h3>
+      <p>De R$5.509 por <strong>R$3.889</strong> (29% OFF) – Frete grátis</p>
+      <a href="https://mercadolivre.com/sec/2hN24pe" target="_blank">Comprar agora</a>
+    </div>
+
+    <div class="produto">
+      <img src="https://http2.mlstatic.com/D_NQ_NP_2X_951578-MLU72879829474_112023-F.webp" alt="PC Gamer Mancer Ryzen 5">
+      <h3>PC Gamer Mancer Ryzen 5 + Monitor 21"</h3>
+      <p>De R$4.179 por <strong>R$2.849</strong> (31% OFF) – Frete grátis</p>
+      <a href="https://mercadolivre.com/sec/2hN24pe" target="_blank">Comprar agora</a>
+    </div>
+  </section>
+
+  <section class="categorias">
+    <h2>📂 Categorias Populares</h2>
+    <ul>
+      <li><a href="https://lista.mercadolivre.com.br/consoles">Consoles e Acessórios</a></li>
+      <li><a href="https://lista.mercadolivre.com.br/pc-gamer">PCs Gamer</a></li>
+      <li><a href="https://lista.mercadolivre.com.br/headset-gamer">Áudio Gamer</a></li>
+      <li><a href="https://lista.mercadolivre.com.br/joystick">Controles e Joysticks</a></li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>© 2025 Achei Comprei</p>
+    <p>Contato: contato@acheicomprei.com.br</p>
+    <p>Siga-nos:
+      <a href="#">Instagram</a> |
+      <a href="#">Facebook</a> |
+      <a href="#">WhatsApp</a>
+    </p>
+  </footer>
+
+</body>
+</html>
